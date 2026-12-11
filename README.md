@@ -1,4 +1,4 @@
-# Minwoo (Mike) Jang
+# Minwoo Jang
 
 **Software Engineer · Robotics & Industrial Automation**
 
